@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e4f66">
+  <meta name="description" content="Linda Dumas, PharmD, BCMTMS. Clinical pharmacy, medication access, and applied AI projects.">
+  <title>Linda Dumas, PharmD | Clinical Pharmacy &amp; Healthcare AI</title>
+
+  <style>
+    :root {
+      --teal: #1e4f66;
+      --coral: #ff937a;
+      --blue: #80b5c6;
+      --blush: #faefed;
+      --ink: #29414d;
+      --line: #d4dfe1;
+      --white: #fff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--white);
+      font: 1.05rem/1.65 system-ui, -apple-system, sans-serif;
+    }
+
+    .wrap {
+      width: min(1080px, 88%);
+      margin-inline: auto;
+    }
+
+    a { color: var(--teal); text-underline-offset: .22em; }
+    a:hover { text-decoration-thickness: 2px; }
+
+    :focus-visible {
+      outline: 3px solid currentColor;
+      outline-offset: 4px;
+    }
+
+    header, footer {
+      color: var(--white);
+      background: var(--teal);
+    }
+
+    header a, footer a { color: inherit; }
+
+    .bar, nav, .actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.3rem;
+    }
+
+    .bar {
+      justify-content: space-between;
+      padding-block: 1.25rem;
+    }
+
+    .brand {
+      font: bold 1.65rem Georgia, serif;
+      text-decoration: none;
+    }
+
+    nav { font-size: .95rem; }
+    nav a { text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+
+    .hero { background: var(--blush); }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(2rem, 6vw, 5rem);
+      padding-block: clamp(3rem, 7vw, 6rem);
+    }
+
+    .byline {
+      margin: 0 0 1rem;
+      color: var(--teal);
+      font-weight: 650;
+    }
+
+    h1, h2, h3 {
+      margin-top: 0;
+      color: var(--teal);
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+    }
+
+    h1 {
+      margin-bottom: 1.4rem;
+      font-size: clamp(2.7rem, 5.5vw, 5rem);
+      line-height: 1.04;
+      letter-spacing: -.045em;
+    }
+
+    h1 em {
+      text-decoration: underline;
+      text-decoration-color: var(--coral);
+      text-decoration-thickness: .07em;
+      text-underline-offset: .12em;
+    }
+
+    .intro { max-width: 51ch; }
+    .actions { margin-top: 1.6rem; }
+
+    .button {
+      display: inline-block;
+      padding: .75rem 1.2rem;
+      border-radius: .35rem;
+      background: var(--teal);
+      color: var(--white);
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    .button:hover { background: #153c4e; }
+    .button:focus-visible { outline-color: var(--teal); }
+
+    .portrait {
+      position: relative;
+      display: grid;
+      place-items: center;
+      justify-self: center;
+      width: min(100%, 21rem);
+      aspect-ratio: 1;
+      overflow: hidden;
+      border: .45rem solid var(--white);
+      border-radius: 50%;
+      background: var(--teal);
+      box-shadow: .65rem .65rem 0 var(--blue);
+    }
+
+    .portrait span {
+      color: var(--white);
+      font: italic clamp(3rem, 7vw, 6rem) Georgia, serif;
+    }
+
+    .portrait img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 35%;
+    }
+
+    .section {
+      padding-block: clamp(2.8rem, 6vw, 4.8rem);
+      border-bottom: 1px solid var(--line);
+    }
+
+    h2 {
+      margin-bottom: 1.3rem;
+      font-size: clamp(2.1rem, 4vw, 3rem);
+      line-height: 1.1;
+      letter-spacing: -.025em;
+    }
+
+    h3 {
+      margin-bottom: .55rem;
+      font-size: 1.55rem;
+      line-height: 1.2;
+    }
+
+    .section p { max-width: 68ch; }
+    .section p:last-child { margin-bottom: 0; }
+
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2rem;
+    }
+
+    .work-grid article {
+      border-top: 4px solid var(--blue);
+      padding-top: 1.2rem;
+    }
+
+    .work-grid article:nth-child(2) { border-color: var(--coral); }
+
+    details {
+      border-top: 1px solid var(--line);
+      padding-block: 1.1rem;
+    }
+
+    summary {
+      cursor: pointer;
+      color: var(--teal);
+      font-weight: 650;
+    }
+
+    summary:hover { text-decoration: underline; }
+    details p { margin: .8rem 0 .2rem; }
+    footer { font-size: .95rem; }
+
+    @media (max-width: 700px) {
+      .hero-grid, .work-grid { grid-template-columns: 1fr; }
+      .portrait {
+        grid-row: 1;
+        justify-self: start;
+        width: 9rem;
+      }
+      nav, .actions { gap: 1rem; }
+      .bar { gap: .7rem 1.25rem; }
+    }
+  </style>
+</head>
+
+<body>
+  <header id="top">
+    <div class="wrap bar">
+      <a class="brand" href="#top">Linda Dumas</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#work">Clinical work</a>
+        <a href="#projects">MBA projects</a>
+        <a href="https://www.apothea.co/">Apothea ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="byline">Linda Dumas, PharmD, BCMTMS</p>
+          <h1 id="headline">A pharmacist’s perspective on <em>healthcare AI.</em></h1>
+          <p class="intro">
+            I lead a community pharmacy in St. Augustine, Florida. My MBA projects
+            explore a question I hear at the pharmacy counter every day: when
+            insurance delays a prescription, how can we give patients a clearer
+            answer about what happens next?
+          </p>
+          <div class="actions">
+            <a class="button" href="#projects">Explore my projects ↓</a>
+            <a href="#work">See my clinical work</a>
+          </div>
+        </div>
+
+        <div class="portrait">
+          <span aria-hidden="true">LD</span>
+          <img
+            src="headshot.jpg"
+            alt="Linda Dumas"
+            width="480"
+            height="480"
+            onerror="this.onerror = function () { this.hidden = true; }; this.src = 'headshot.png';">
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="section" id="about">
+        <h2>About me</h2>
+        <p>
+          I started my pharmacy career as a technician and worked my way to
+          pharmacy manager. Today, I help patients navigate coverage decisions,
+          coach pharmacists stepping into leadership, and mentor PharmD students
+          at the University of Florida.
+        </p>
+        <p>
+          I founded <a href="https://www.apothea.co/">Apothea Pharmaceutical
+          Consulting</a> to make pharmacy expertise easier to understand and use.
+          Now, as an MBA candidate in Artificial Intelligence at the University of
+          Southern Indiana, I bring that same perspective to technology. When I
+          evaluate a tool, I picture the pharmacist, technician, or patient who
+          would use it on a busy afternoon.
+        </p>
+      </section>
+
+      <section class="section" id="work">
+        <h2>Selected clinical work</h2>
+        <div class="work-grid">
+          <article>
+            <h3>Medication access at discharge</h3>
+            <p>
+              Through a Meds-to-Beds partnership with UF Health St. Johns,
+              I trained hospital and pharmacy staff on bedside prescription
+              delivery. We worked together to identify coverage and medication
+              issues while patients were still in the hospital, when both teams
+              could help resolve them.
+            </p>
+          </article>
+
+          <article>
+            <h3>Developing pharmacy leaders</h3>
+            <p>
+              I coached eight assistant pharmacy managers who went on to earn
+              promotions. I also mentor PharmD students through clinical
+              rotations and long-term career coaching at the University of Florida.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <h2>MBA projects</h2>
+
+        <details open>
+          <summary>RxAccess AI · Insurance communication</summary>
+          <p>
+            A patient wants to know when they can pick up a prescription.
+            Their prescriber needs to know what the insurer requires. This
+            academic project explores how AI could help pharmacy staff explain
+            the same coverage issue to each person and make the next step clear.
+          </p>
+        </details>
+
+        <details>
+          <summary>AI ethics audit · Evaluating model responses</summary>
+          <p>
+            I tested ChatGPT with a series of prompts and documented its
+            responses. The audit gave me a way to examine individual answers
+            and explain where human judgment matters when evaluating an AI tool.
+          </p>
+        </details>
+
+        <details>
+          <summary>Sentiment analysis · Reading customer reviews</summary>
+          <p>
+            I used Google Cloud Natural Language to analyze ten reviews of
+            Kookaburra Coffee Beachside. I compared each score with the
+            reviewer’s own words to see how well the numbers captured what
+            customers wanted the business to know.
+          </p>
+        </details>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap bar">
+      <span>Linda Dumas, PharmD, BCMTMS · St. Augustine, Florida</span>
+      <nav aria-label="Footer navigation">
+        <a href="https://www.linkedin.com/in/lindadumas/">LinkedIn</a>
+        <a href="https://www.apothea.co/">Apothea</a>
+        <a href="#top">Back to top ↑</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
